@@ -1,0 +1,96 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background-color:  #0d6efd ;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+
+.navbar-left a {
+  color: #0A66C2;
+  font-size: 24px;
+}
+
+.navbar-right a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar-right a:hover {
+  color: #0A66C2; 
+}
+
+
+ section {
+  
+  scroll-margin-top: 40px;
+}
+
+.footer {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fff;
+}
+
+.footer h2 {
+  color: #0066ff;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: translateY(-8px);
+}
+
+.email {
+  background: #ff5b7f;
+}
+
+.linkedin {
+  background: #0a66c2;
+}
+
+.github {
+  background: #24292f;
+}
